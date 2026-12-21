@@ -29,6 +29,7 @@ Campus Connect is a student management application built with Node.js, Express.j
 | DELETE | /api/students/:id | Delete a student |
 | GET | /test-db | Test database connectivity |
 
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-21 at 7 19 13 PM" src="https://github.com/user-attachments/assets/66cc38e6-2456-436b-866a-3e5f7dd4e8c4" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-21 at 7 01 14 PM" src="https://github.com/user-attachments/assets/1af94051-87fa-41f3-ac99-a40f16a21eee" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-21 at 7 10 53 PM" src="https://github.com/user-attachments/assets/43fc590e-4a34-4846-9cdf-c5ff30179ad5" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-21 at 7 11 52 PM" src="https://github.com/user-attachments/assets/0534abe7-e3ba-406d-9f23-825f966ab965" />
